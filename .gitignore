@@ -1,0 +1,30 @@
+# Quartus: gerados na compilacao
+db/
+incremental_db/
+output_files/
+greybox_tmp/
+*.qws
+*.bak
+*.rpt
+*.summary
+*.smsg
+*.done
+*.jdi
+*.sld
+*.pin
+*.qarlog
+c5_pin_model_dump.txt
+PLLJ_PLLSPE_INFO.txt
+
+# Simulacao (ModelSim / VWF)
+simulation/
+work/
+transcript
+*.wlf
+
+# Backups e LaTeX
+*.antigo
+*.aux
+*.log
+*.out
+*.synctex.gz

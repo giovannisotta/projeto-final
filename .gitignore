@@ -22,9 +22,5 @@ work/
 transcript
 *.wlf
 
-# Backups e LaTeX
+# Backups
 *.antigo
-*.aux
-*.log
-*.out
-*.synctex.gz

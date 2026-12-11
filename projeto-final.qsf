@@ -121,4 +121,6 @@ set_location_assignment PIN_N20 -to HEX5[6]
 set_location_assignment PIN_L19 -to HEX5[7]
 
 
+set_global_assignment -name SDC_FILE projeto-final.sdc
+
 set_instance_assignment -name PARTITION_HIERARCHY root_partition -to | -section_id Top
